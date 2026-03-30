@@ -16,6 +16,7 @@ Food ordering automation via Claude Code skills and Chrome MCP browser automatio
 ## Available Commands
 
 - `/order-circulus` — Order from Circulus Lanches (lanches, cachorros, porcoes, bebidas)
+- `/order-meualmoco` — Order from MeuAlmoco (buffet digital, refeicoes, linha saudavel, vegetarianos, sobremesas, bebidas)
 
 ## Conventions for Adding New Restaurant Skills
 

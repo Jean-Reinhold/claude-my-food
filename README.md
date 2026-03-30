@@ -31,6 +31,7 @@ Then inside Claude Code:
 | Restaurant | Platform | Command | Menu |
 |---|---|---|---|
 | Circulus Lanches | Anota AI | `/order-circulus` | Lanches, cachorros, porcoes, bebidas |
+| MeuAlmoco | MenuDino | `/order-meualmoco` | Buffet digital, refeicoes, linha saudavel, vegetarianos, sobremesas, bebidas |
 
 ## How It Works
 
